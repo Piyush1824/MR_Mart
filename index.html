@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MR Mart – Fresh Groceries Delivered to Your Door</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg sticky-top py-3" id="nav">
+  <div class="container">
+    <a class="brand navbar-brand" href="#"><span class="logo" style="color:inherit">🛒</span> MR <span>Mart</span></a>
+    <button class="navbar-toggler border-0" type="button" id="menuToggle" aria-label="Toggle menu" aria-expanded="false"><i class="bi bi-list fs-2 text-green"></i></button>
+    <div class="collapse navbar-collapse" id="mainMenu">
+      <form class="search-wrap d-flex flex-grow-1 mx-lg-4 my-3 my-lg-0" role="search" onsubmit="return false">
+        <div class="input-group">
+          <input class="form-control" type="search" placeholder="Search for fruits, milk, snacks…" aria-label="Search">
+          <button class="btn btn-green px-3" type="submit" aria-label="Search"><i class="bi bi-search"></i></button>
+        </div>
+      </form>
+      <div class="d-flex align-items-center gap-3">
+        <a href="#" class="btn btn-outline-success px-3"><i class="bi bi-person me-1"></i>Login</a>
+        <a href="#" class="cart-link fs-5" aria-label="Cart"><i class="bi bi-cart3"></i><span class="cart-badge" id="cartCount">0</span></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<header class="hero">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6 reveal">
+        <span class="pill mb-3"><span class="dot"></span>Delivery in 30 minutes</span>
+        <h1 class="mb-3">Fresh Groceries Delivered to <span class="grad">Your Door</span></h1>
+        <p class="lead text-secondary mb-4">Farm-fresh fruits, vegetables and daily essentials, picked this morning and at your doorstep within hours.</p>
+        <a href="#products" class="btn btn-orange btn-lg px-4">Shop Now <i class="bi bi-arrow-right ms-1"></i></a>
+        <div class="d-flex gap-4 mt-4">
+          <div class="stat"><b>5,000+</b><span>Products</span></div>
+          <div class="stat"><b>30 min</b><span>Avg. delivery</span></div>
+          <div class="stat"><b>4.8 ★</b><span>Customer rating</span></div>
+        </div>
+      </div>
+      <div class="col-lg-6 reveal" style="--d:.15s">
+        <div class="hero-stage" aria-hidden="true">
+          <div class="hero-circle"></div>
+          <span class="fl f1">🥑</span><span class="fl f2">🍎</span><span class="fl f3">🥕</span><span class="fl f4">🍊</span><span class="fl f5">🥦</span>
+          <div class="float-card c1"><i class="bi bi-truck"></i>Free delivery</div>
+          <div class="float-card c2"><i class="bi bi-leaf-fill"></i>100% fresh</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Categories -->
+<section class="py-5" id="categories">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-end mb-4 reveal">
+      <div><h2 class="section-title mb-1">Shop by Category</h2><p class="section-sub mb-0">Everything your kitchen needs</p></div>
+      <a href="#" class="view-all d-none d-sm-inline">View all <i class="bi bi-arrow-right"></i></a>
+    </div>
+    <div class="row g-3 g-md-4">
+      <div class="col-6 col-md-4 col-lg-2 reveal" style="--d:0s"><a href="#" class="cat-card" style="--tint:#fdeceb"><span class="cat-emoji">🍎</span><div class="fw-bold mt-2">Fruits</div></a></div>
+      <div class="col-6 col-md-4 col-lg-2 reveal" style="--d:.06s"><a href="#" class="cat-card" style="--tint:#e9f6ec"><span class="cat-emoji">🥦</span><div class="fw-bold mt-2">Vegetables</div></a></div>
+      <div class="col-6 col-md-4 col-lg-2 reveal" style="--d:.12s"><a href="#" class="cat-card" style="--tint:#eaf3fb"><span class="cat-emoji">🥛</span><div class="fw-bold mt-2">Dairy</div></a></div>
+      <div class="col-6 col-md-4 col-lg-2 reveal" style="--d:.18s"><a href="#" class="cat-card" style="--tint:#fff1e0"><span class="cat-emoji">🍪</span><div class="fw-bold mt-2">Snacks</div></a></div>
+      <div class="col-6 col-md-4 col-lg-2 reveal" style="--d:.24s"><a href="#" class="cat-card" style="--tint:#f3ecfa"><span class="cat-emoji">🥤</span><div class="fw-bold mt-2">Beverages</div></a></div>
+      <div class="col-6 col-md-4 col-lg-2 reveal" style="--d:.3s"><a href="#" class="cat-card" style="--tint:#fbf4dc"><span class="cat-emoji">🌾</span><div class="fw-bold mt-2">Staples</div></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- Offer ticker -->
+<section class="ticker" aria-label="Offers">
+  <div class="ticker-track">
+    <span>🚚 Free delivery above ₹499</span><span>🌿 100% fresh guarantee</span><span>⚡ 30-minute delivery</span><span>💸 Extra 10% off on UPI</span>
+    <span>🚚 Free delivery above ₹499</span><span>🌿 100% fresh guarantee</span><span>⚡ 30-minute delivery</span><span>💸 Extra 10% off on UPI</span>
+  </div>
+</section>
+
+<!-- Products -->
+<section class="py-5" id="products">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-end mb-4 reveal">
+      <div><h2 class="section-title mb-1">Featured Products</h2><p class="section-sub mb-0">Hand-picked and fresh today</p></div>
+      <a href="#" class="view-all d-none d-sm-inline">View all <i class="bi bi-arrow-right"></i></a>
+    </div>
+    <div class="row g-3 g-md-4" id="grid"></div>
+  </div>
+</section>
+
+<!-- App strip -->
+<section class="pb-5">
+  <div class="container">
+    <div class="app-strip reveal">
+      <div class="row align-items-center g-3 position-relative">
+        <div class="col-md-7 text-center text-md-start">
+          <h2 class="fw-bold mb-2">Get our app</h2>
+          <p class="mb-4 opacity-75">Order faster, track your delivery live and unlock app-only deals.</p>
+          <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-md-start">
+            <a href="#" class="app-btn"><i class="bi bi-google-play"></i><span>Google Play</span></a>
+            <a href="#" class="app-btn"><i class="bi bi-apple"></i><span>App Store</span></a>
+          </div>
+        </div>
+        <div class="col-md-5 text-center"><span class="phone" aria-hidden="true">📱</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="pt-5 pb-3">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="brand text-white mb-2">🛒 MR <span>Mart</span></div>
+        <p class="small">Fresh groceries, fair prices and fast delivery, every day.</p>
+        <div class="social">
+          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="X"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>Quick Links</h6>
+        <ul class="list-unstyled small">
+          <li class="mb-1"><a href="#categories">Categories</a></li>
+          <li class="mb-1"><a href="#products">Products</a></li>
+          <li class="mb-1"><a href="#">Offers</a></li>
+          <li class="mb-1"><a href="#">Track Order</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-3">
+        <h6>Contact</h6>
+        <ul class="list-unstyled small">
+          <li class="mb-1"><i class="bi bi-geo-alt me-2"></i>12 Market Road, Mumbai</li>
+          <li class="mb-1"><i class="bi bi-telephone me-2"></i>+91 98765 43210</li>
+          <li class="mb-1"><i class="bi bi-envelope me-2"></i>help@mrmart.in</li>
+        </ul>
+      </div>
+      <div class="col-lg-3">
+        <h6>We Accept</h6>
+        <span class="pay upi">UPI</span><span class="pay visa">VISA</span><span class="pay"><span class="m1">●</span><span class="m2">●</span> Mastercard</span>
+      </div>
+    </div>
+    <hr class="border-secondary mt-4">
+    <p class="text-center small mb-0">© 2026 MR Mart. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="toast-fm" id="toast" role="status" aria-live="polite">Added to cart ✓</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
